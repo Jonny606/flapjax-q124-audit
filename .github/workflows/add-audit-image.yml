@@ -1,0 +1,30 @@
+name: Add audit screenshot
+on:
+  push:
+    paths:
+      - '.github/workflows/add-audit-image.yml'
+permissions:
+  contents: write
+jobs:
+  add-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download and commit audit.png
+        run: |
+          curl -fsSL --retry 5 --retry-delay 3 -o audit.png "https://pomf2.lain.la/f/7zpz4eda.png"
+          python3 - <<'PY'
+          import hashlib
+          d=open('audit.png','rb').read()
+          print('bytes', len(d), 'sha256', hashlib.sha256(d).hexdigest())
+          assert len(d)==1932921
+          assert hashlib.sha256(d).hexdigest()=='53537b2a7fdf36d1f150497cdd32ebaca058098636d1551330ab999e2fa35687'
+          assert d[:8]==b'\x89PNG\r\n\x1a\n'
+          PY
+          git config user.name "Jonny606"
+          git config user.email "yosyas607@gmail.com"
+          git add audit.png
+          git commit -m "Add audit.png raw page screenshot"
+          git push
