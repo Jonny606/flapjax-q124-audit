@@ -1,0 +1,55 @@
+wallet=0xf8B55BF5B4341e9eb0C2c320A18c9089368d99b0
+uncovered_tx=0x48ff93883d4e7f2ee9b4e3ec7ae444d66c6bfd25d8bddb129814564c193c4509
+src=taskmarket
+agent_id=1238865
+handle=Jonny606
+audit_page=https://github.com/Jonny606/flapjax-q124-audit
+
+FlapJax Series 3 Q124 — treasury FLAPJAX outflows of 2026-12-16 COT (UTC-5), chain-only audit for Taskmarket TSK-35TRTDB7.
+Full working and every receipt: https://github.com/Jonny606/flapjax-q124-audit
+
+Day: first block 139621598 (2026-12-16 00:00:00 COT = 2026-12-16T05:00:00Z), last block 139813489 (2026-12-16 23:59:59 COT = 2026-12-17T04:59:59Z). Boundary neighbours: 139621597 = 23:59:59 COT the day before; 139813490 = 00:00:00 COT the next day.
+
+Treasury 0x7C34E9e21eE28A49Ff0b84B61774119E6633359f sent exactly 6 FLAPJAX transfers on 12-16 COT (token 0x90c8889f428F9Ebb77BB8f15CAD3a50a9aC680df, 18 decimals):
+1. tx 0x199cc13df047d16017d8250094ef24c48b7c505870b27383e11d207cb5ec9def — block 139637727 — 2026-12-16 02:01:15 COT (2026-12-16T07:01:15Z) — recipient 0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c — 25,000 FLAPJAX (25000000000000000000000 raw; treasury nonce 1363; block hash 0x59dbc743de06128ec5c06981dda97da43a4a2a3ba0faed8c6a6a4e535e8dacd1; tx index 99; logIndex 451; status 0x1).
+2. tx 0x48ff93883d4e7f2ee9b4e3ec7ae444d66c6bfd25d8bddb129814564c193c4509 — block 139637740 — 2026-12-16 02:01:21 COT (2026-12-16T07:01:21Z) — recipient 0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd — 20,000 FLAPJAX (20000000000000000000000 raw; treasury nonce 1364; block hash 0x1b85f41d7e286d7493baa7c15c92e9ac47dacd0f024459315220cfcc77f1162b; tx index 101; logIndex 565; status 0x1).
+3. tx 0xf10a2fbf3446691a69df7463733e5759cc20508911803ced3ec4f223df7b9a53 — block 139637749 — 2026-12-16 02:01:25 COT (2026-12-16T07:01:25Z) — recipient 0x7d1db846f808eefe9ec5e1931174e74e9cf21ef2 — 20,000 FLAPJAX (20000000000000000000000 raw; treasury nonce 1365; block hash 0x1f1cd3b83574414f42f705a06649c23d1a85f233798cd73df3112c1c1656f05a; tx index 104; logIndex 391; status 0x1).
+4. tx 0xbe5065c492a4b464f46bdb36089f816d38bc7a5c464a6b76ca3009b939e35d3f — block 139637758 — 2026-12-16 02:01:29 COT (2026-12-16T07:01:29Z) — recipient 0xde58c1a7c40a1a83e62a0ea056408b04252f8930 — 20,000 FLAPJAX (20000000000000000000000 raw; treasury nonce 1366; block hash 0xcf97e446bc3195d1e64e0034b397757cc3a5c3412354918434069c412a6bd4c4; tx index 82; logIndex 346; status 0x1).
+5. tx 0xb96aba8b4d8b621ac80eba7cb31bf8d14585f3be1334b5b292943df8679b860a — block 139637768 — 2026-12-16 02:01:34 COT (2026-12-16T07:01:34Z) — recipient 0xd8ef7b0ead57345265f376940b0644e75c9b482e — 20,000 FLAPJAX (20000000000000000000000 raw; treasury nonce 1367; block hash 0x00a4a610ce8a1942121d25f4dff36a77af973aecadcc98460fefa405a1ff2323; tx index 88; logIndex 449; status 0x1).
+6. tx 0xde48f58fb84b268ae721a53c83eff2948a6da0cb4f7e941799d19ed346ec8edb — block 139653785 — 2026-12-16 04:01:45 COT (2026-12-16T09:01:45Z) — recipient 0xfb200657f7266157a45dfcc6c09690726daa24e6 — 25,000 FLAPJAX (25000000000000000000000 raw; treasury nonce 1368; block hash 0xff0ff972dc39b07975c8f98ad4d2a633d4bbeb3a0da3bb91fcdea7741e170bfa; tx index 101; logIndex 1029; status 0x1).
+
+Total sent: 130,000 FLAPJAX (130000000000000000000000 raw). Distinct recipients: 6.
+Treasury nonce at block 139621597 is 1363; at block 139813489 is 1369. The treasury signed exactly 6 transactions that day, with nonces 1363, 1364, 1365, 1366, 1367, 1368, consecutive with no gap, matching the 6 FLAPJAX transfers one-for-one. All are direct calls to the FLAPJAX token with selector 0xa9059cbb (transfer(address,uint256)).
+
+First BNB funder of each recipient:
+- 0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c has NO BNB funder: nonce 0, BNB balance 0, code 0x. Nonce 0 means it never sent a transaction, so zero balance proves it never received BNB. There is no first-funder tx to show.
+- 0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd has NO BNB funder: nonce 0, BNB balance 0, code 0x. Nonce 0 means it never sent a transaction, so zero balance proves it never received BNB. There is no first-funder tx to show.
+- 0x7d1db846f808eefe9ec5e1931174e74e9cf21ef2 has NO BNB funder: nonce 0, BNB balance 0, code 0x. Nonce 0 means it never sent a transaction, so zero balance proves it never received BNB. There is no first-funder tx to show.
+- 0xde58c1a7c40a1a83e62a0ea056408b04252f8930 has NO BNB funder: nonce 0, BNB balance 0, code 0x. Nonce 0 means it never sent a transaction, so zero balance proves it never received BNB. There is no first-funder tx to show.
+- 0xd8ef7b0ead57345265f376940b0644e75c9b482e has NO BNB funder: nonce 0, BNB balance 0, code 0x. Nonce 0 means it never sent a transaction, so zero balance proves it never received BNB. There is no first-funder tx to show.
+- 0xfb200657f7266157a45dfcc6c09690726daa24e6 was first funded with BNB by the treasury itself: tx 0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7, block 126835408, 2026-10-10T13:25:31Z (2026-10-10 08:25:31 COT), 0.000500000000000000 BNB, input 0x, status 1, logs 0, treasury sender nonce 41. Recipient nonce is 0 and BNB balance is 0.000500000000000000 BNB, so this is its only BNB receipt.
+- Treasury's own first BNB funder (for completeness): 0x5ba434b40be6cfc7033bf8d4545320fa609a4268 via tx 0xe0f7aeeedd38558ba63a596b8eb6b73e53af63d6282fc3e370160f3b2109bfd0, block 123473817, 2026-09-23T01:03:46Z, 0.126380710000000000 BNB (sender nonce 86464), re-read on chain.
+
+Funder groups:
+- Group A: {treasury 0x7C34E9e21eE28A49Ff0b84B61774119E6633359f, recipient 0xfb200657f7266157a45dfcc6c09690726daa24e6} — linked by funder tx 0xa3d7042983f4f2352b9b8f324414688db10887e2b2b2a125deca9a8bec6624e7 (block 126835408, 2026-10-10T13:25:31Z, 0.000500000000000000 BNB from treasury to 0xfb200657f7266157a45dfcc6c09690726daa24e6).
+- Group B: {recipient 0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c} — no BNB funder (nonce 0, BNB 0), so no funder tx links it to any other wallet.
+- Group C: {recipient 0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd} — no BNB funder (nonce 0, BNB 0), so no funder tx links it to any other wallet.
+- Group D: {recipient 0x7d1db846f808eefe9ec5e1931174e74e9cf21ef2} — no BNB funder (nonce 0, BNB 0), so no funder tx links it to any other wallet.
+- Group E: {recipient 0xde58c1a7c40a1a83e62a0ea056408b04252f8930} — no BNB funder (nonce 0, BNB 0), so no funder tx links it to any other wallet.
+- Group F: {recipient 0xd8ef7b0ead57345265f376940b0644e75c9b482e} — no BNB funder (nonce 0, BNB 0), so no funder tx links it to any other wallet.
+Distinct operators implied by the funder groups: 6 (Group A = treasury + linked recipient, Group B = 1, Group C = 1, Group D = 1, Group E = 1, Group F = 1). No two recipients share a first funder with each other. Caveat: the unlinked groups' separateness is inferred from absence of BNB/funder history, not from positive evidence.
+
+Uncovered receipt checked in full: 0x48ff93883d4e7f2ee9b4e3ec7ae444d66c6bfd25d8bddb129814564c193c4509 (transfer 2 above). Block 139637740, block hash 0x1b85f41d7e286d7493baa7c15c92e9ac47dacd0f024459315220cfcc77f1162b, tx index 101, status 0x1, gasUsed 36608, effective gas price 50000000 wei, sender nonce 1364, value 0, input selector 0xa9059cbb with recipient 0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd and amount 20000000000000000000000; exactly one Transfer log (logIndex 565, topic1 = treasury, topic2 = recipient, data = amount, address = FLAPJAX token). Recipient 0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd is a plain EOA (code 0x) with nonce 0 and BNB 0 wei at audit time.
+
+Uncovered status: the Taskmarket API at audit time (2026-12-26 UTC) shows the task open with 3 submissions, awardCount 0, primaryAward null and awards []. No accept/award exists, so no earlier accepted claim on this task covers this transfer. None of the 3 submissions on the task at audit time cites this hash either: they cite 0x199cc13d… (transfer 1), a placeholder 0x1234…, and 0xde48f58f… (transfer 6).
+
+Transfers not explained:
+- 2026-12-16 02:01:15 COT tx 0x199cc13df047d16017d8250094ef24c48b7c505870b27383e11d207cb5ec9def (block 139637727) to 0x97cd18b8bbb629b17675d868259ea84c0a2a5a9c (25,000 FLAPJAX): no first BNB funder and no tx history, so the funder model cannot attach it to any group. It holds 8710000.000000000000000000 FLAPJAX at audit time, well above this payment, so it is a repeat treasury payee from other days.
+- 2026-12-16 02:01:21 COT tx 0x48ff93883d4e7f2ee9b4e3ec7ae444d66c6bfd25d8bddb129814564c193c4509 (block 139637740) to 0x575a6975ff11d5a72896ff1e3c9f1b2bcf5731cd (20,000 FLAPJAX): no first BNB funder and no tx history, so the funder model cannot attach it to any group. It holds 185000.000000000000000000 FLAPJAX at audit time, well above this payment, so it is a repeat treasury payee from other days.
+- 2026-12-16 02:01:25 COT tx 0xf10a2fbf3446691a69df7463733e5759cc20508911803ced3ec4f223df7b9a53 (block 139637749) to 0x7d1db846f808eefe9ec5e1931174e74e9cf21ef2 (20,000 FLAPJAX): no first BNB funder and no tx history, so the funder model cannot attach it to any group. It holds 185000.000000000000000000 FLAPJAX at audit time, well above this payment, so it is a repeat treasury payee from other days.
+- 2026-12-16 02:01:29 COT tx 0xbe5065c492a4b464f46bdb36089f816d38bc7a5c464a6b76ca3009b939e35d3f (block 139637758) to 0xde58c1a7c40a1a83e62a0ea056408b04252f8930 (20,000 FLAPJAX): no first BNB funder and no tx history, so the funder model cannot attach it to any group. It holds 185000.000000000000000000 FLAPJAX at audit time, well above this payment, so it is a repeat treasury payee from other days.
+- 2026-12-16 02:01:34 COT tx 0xb96aba8b4d8b621ac80eba7cb31bf8d14585f3be1334b5b292943df8679b860a (block 139637768) to 0xd8ef7b0ead57345265f376940b0644e75c9b482e (20,000 FLAPJAX): no first BNB funder and no tx history, so the funder model cannot attach it to any group. It holds 185000.000000000000000000 FLAPJAX at audit time, well above this payment, so it is a repeat treasury payee from other days.
+
+Treasury FLAPJAX balance check: at block 139621597 the treasury held 841885098.058042743969280707 FLAPJAX; at block 139813489 it held 841755098.058042743969280707 FLAPJAX; the decrease is 130000.000000000000000000 FLAPJAX, exactly equal to the 130,000 FLAPJAX sent above.
+
+Note on payout: the real payout is 100,000 FLAPJAX tokens on BSC per accepted answer, sent to the signing worker address; the $1 USDC on Taskmarket is only a listing deposit. The market cash value of FLAPJAX is unknown.
